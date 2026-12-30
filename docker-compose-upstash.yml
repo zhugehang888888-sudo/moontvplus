@@ -1,0 +1,13 @@
+services:
+  moontv-core:
+    image: xiaoyaozikeji/moontvplus:latest
+    container_name: moontv-core
+    restart: on-failure
+    ports:
+      - '3000:3000'
+    environment:
+      - USERNAME=admin
+      - PASSWORD=admin_password
+      - NEXT_PUBLIC_STORAGE_TYPE=upstash
+      - UPSTASH_URL=你的_HTTPS_ENDPOINT
+      - UPSTASH_TOKEN=你的_TOKEN
